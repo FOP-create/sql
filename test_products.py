@@ -8,7 +8,7 @@ def client():
         yield client
 
 def test_get_products(client):
-    """Проверка, что эндпоинт /products возвращает JSON"""
+    """Проверка, что эндпоинт /products возвращае_т JSON"""
     rv = client.get('/products')
     assert rv.status_code == 200
     assert isinstance(rv.json, list)
